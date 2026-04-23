@@ -1,0 +1,1 @@
+{"categorical_cols": ["gender", "region", "highest_education", "imd_band", "age_band", "disability"], "final_result_classes": ["Distinction", "Fail", "Pass", "Withdrawn"]}
